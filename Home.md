@@ -1,0 +1,1 @@
+[Home](../Home) | [Hardware Setup](../Hardware-Setup) | [Firmware](../Firmware-Installation) | [Usage](../Using-the-Controller) | [Advanced Features](../Advanced-Features) | [Troubleshooting](../Troubleshooting)
