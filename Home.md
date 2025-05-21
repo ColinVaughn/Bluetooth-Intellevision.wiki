@@ -1,1 +1,1 @@
-[Home](../Home) | [Hardware Setup](../Hardware-Setup) | [Firmware](../Firmware-Installation) | [Usage](../Using-the-Controller) | [Advanced Features](../Advanced-Features) | [Troubleshooting](../Troubleshooting)
+[Home](https://github.com/ColinVaughn/Bluetooth-Intellevision/wiki/hardware-setup) | [Hardware Setup](../Hardware-Setup) | [Firmware](../Firmware-Installation) | [Usage](../Using-the-Controller) | [Advanced Features](../Advanced-Features) | [Troubleshooting](../Troubleshooting)
